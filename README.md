@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CodePilot
 
-## Getting Started
+CodePilot is an AI-powered code review assistant in development. The goal is to let developers paste code, explore potential issues, and understand suggested improvements.
 
-First, run the development server:
+## Current progress
+
+The homepage previews the black and red theme, a reusable button, and responsive navigation. On small screens, the menu slides in from the right. Switching to the desktop layout closes the drawer.
+
+The Features and How It Works sections are planned. Sign In, Get Started, and Review Code are currently placeholders. Authentication and AI reviews are still in development planning.
+
+## Run locally
+
+With Node.js and npm installed, run these commands from the project root. The first installs the dependencies recorded in the lockfile. The second starts the Next.js development server.
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [localhost:3000](http://localhost:3000) or the local URL printed in the terminal.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Frontend
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+CodePilot uses the Next.js App Router, React, TypeScript, and Tailwind CSS v4. The interface uses shadcn/ui with the Base Nova preset, Base UI, Lucide icons, and Geist fonts.
 
-## Learn More
+| File | Purpose |
+| --- | --- |
+| [app/page.tsx](app/page.tsx) | Homepage content |
+| [app/layout.tsx](app/layout.tsx) | Site metadata, fonts, and dark mode |
+| [app/globals.css](app/globals.css) | Theme colors and global styles |
+| [components/layout/navbar.tsx](components/layout/navbar.tsx) | Desktop navigation and mobile drawer |
+| [components/ui/button.tsx](components/ui/button.tsx) | Shared button styles and variants |
 
-To learn more about Next.js, take a look at the following resources:
+## Development checks
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Run `npm run lint` to check the code with ESLint.
+- Run `npm run build` to create a production build.
+- To check the responsive menu, open the drawer at 375px, widen the viewport to 1024px, then return to 375px. The drawer should stay closed until you reopen it.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Roadmap
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Complete the landing page and interactive review preview.
+2. Build the code submission form and review results view.
+3. Add backend APIs, authentication, and saved review history.
+4. Integrate AI feedback, test the review flow, and deploy.
