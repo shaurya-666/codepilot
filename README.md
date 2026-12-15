@@ -8,7 +8,9 @@ The homepage features a centered hero with a faint grid and a red glow. The badg
 
 On small screens, the buttons stack vertically and the navigation opens in a right-side drawer. Switching to the desktop layout closes the drawer.
 
-The Features and How It Works sections are planned. Sign In, Get Started, and View Demo are placeholders while work continues on authentication, the review workspace, and the interactive preview.
+The [code review preview](components/landing/code-preview.tsx) displays a Python shopping cart calculator in `cart.py` with line numbers and server-side syntax highlighting from Shiki’s GitHub Dark theme. The review panel sits beside the code on desktop and stacks below it on mobile. The Review Code button is a placeholder.
+
+The Features and How It Works sections are planned. Sign In, Get Started, and View Demo are placeholders.
 
 ## Run locally
 
