@@ -1,5 +1,5 @@
 import Navbar from "@/components/layout/navbar";
-import { Button } from "@/components/ui/button";
+import Hero from "@/components/landing/hero";
 
 export default function Home() {
   return (
@@ -7,11 +7,7 @@ export default function Home() {
       <Navbar />
 
       <main>
-        <h1>CodePilot</h1>
-        <p className="text-muted-foreground">
-          AI-powered code review assistant.
-        </p>
-        <Button>Review Code</Button>
+        <Hero />
       </main>
     </>
   );

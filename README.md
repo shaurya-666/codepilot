@@ -4,9 +4,11 @@ CodePilot is an AI-powered code review assistant in development. The goal is to 
 
 ## Current progress
 
-The homepage previews the black and red theme, a reusable button, and responsive navigation. On small screens, the menu slides in from the right. Switching to the desktop layout closes the drawer.
+The homepage features a centered hero with a faint grid and a red glow. The badge, headline, description, and buttons appear in sequence. Visitors who prefer reduced motion see the content immediately.
 
-The Features and How It Works sections are planned. Sign In, Get Started, and Review Code are currently placeholders. Authentication and AI reviews are still in development planning.
+On small screens, the buttons stack vertically and the navigation opens in a right-side drawer. Switching to the desktop layout closes the drawer.
+
+The Features and How It Works sections are planned. Sign In, Get Started, and View Demo are placeholders while work continues on authentication, the review workspace, and the interactive preview.
 
 ## Run locally
 
@@ -26,6 +28,7 @@ CodePilot uses the Next.js App Router, React, TypeScript, and Tailwind CSS v4. T
 | File | Purpose |
 | --- | --- |
 | [app/page.tsx](app/page.tsx) | Homepage content |
+| [components/landing/hero.tsx](components/landing/hero.tsx) | Landing page headline and description |
 | [app/layout.tsx](app/layout.tsx) | Site metadata, fonts, and dark mode |
 | [app/globals.css](app/globals.css) | Theme colors and global styles |
 | [components/layout/navbar.tsx](components/layout/navbar.tsx) | Desktop navigation and mobile drawer |

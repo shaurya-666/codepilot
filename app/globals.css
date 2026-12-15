@@ -128,3 +128,7 @@
     @apply font-sans;
   }
 }
+
+@utility fade-up {
+  @apply animate-in fade-in slide-in-from-bottom-4 duration-700 fill-mode-both;
+}
