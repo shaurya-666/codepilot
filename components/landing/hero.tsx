@@ -39,7 +39,13 @@ export default function Hero() {
           />
         </Button>
 
-        <Button variant="outline" size="lg" className="h-12 px-6 text-base">
+        <Button
+          variant="outline"
+          size="lg"
+          className="h-12 px-6 text-base"
+          render={<a href="#demo" />}
+          nativeButton={false}
+        >
           <Play className="size-4" aria-hidden="true" />
           View Demo
         </Button>

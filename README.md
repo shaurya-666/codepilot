@@ -10,9 +10,9 @@ On small screens, the buttons stack vertically and the navigation opens in a rig
 
 The [code review preview](components/landing/code-preview.tsx) displays a Python shopping cart calculator in `cart.py` with line numbers and server-side syntax highlighting from Shiki’s GitHub Dark theme. The review panel sits beside the code on desktop and stacks below it on mobile.
 
-Select **Review Code** to start a [three-second simulation](components/landing/review-demo.tsx). The demo highlights line 7, where a large discount can make the total negative. Select **Apply Fix** to see how `max(0, total - discount)` prevents that. **Replay Demo** restores the original code and starts another review. No code is sent to an AI service.
+Select **Review Code** to start a [three-second simulation](components/landing/review-demo.tsx). A red line scans the editor unless you prefer reduced motion. The demo highlights line 7, where a large discount can make the total negative. Select **Apply Fix** to see how `max(0, total - discount)` prevents that. **Replay Demo** restores the original code and starts another review. No code is sent to an AI service.
 
-The Features and How It Works sections are planned. Sign In, Get Started, and View Demo are placeholders.
+Select **View Demo** in the hero to jump to the interactive preview. The Features and How It Works sections are planned. Sign In and Get Started are placeholders.
 
 ## Run locally
 

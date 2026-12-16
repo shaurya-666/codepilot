@@ -47,7 +47,13 @@ export default function ReviewDemo({ tokens, fixedTokens }: ReviewDemoProps) {
           </span>
         </header>
         <div className="grid md:grid-cols-[3fr_2fr]">
-          <div className="min-h-80 min-w-0 overflow-x-auto p-6">
+          <div className="relative min-h-80 min-w-0 overflow-x-auto overflow-y-hidden p-6">
+  {status === "reviewing" && (
+    <div
+      aria-hidden="true"
+      className="pointer-events-none absolute inset-x-0 top-0 z-10 h-0.5 bg-primary shadow-[0_0_15px_#ff3333] motion-safe:animate-[scan_3s_linear_forwards] motion-reduce:hidden"
+    />
+  )}
             <pre className="font-mono text-sm leading-7">
               <code>
                 {displayedTokens.map((line, lineIndex) => (

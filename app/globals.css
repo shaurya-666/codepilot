@@ -132,3 +132,23 @@
 @utility fade-up {
   @apply animate-in fade-in slide-in-from-bottom-4 duration-700 fill-mode-both;
 }
+
+@keyframes scan {
+  0% {
+    top: 0%;
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  90% {
+    opacity: 1;
+  }
+
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
