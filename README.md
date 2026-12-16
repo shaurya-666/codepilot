@@ -12,7 +12,11 @@ The [code review preview](components/landing/code-preview.tsx) displays a Python
 
 Select **Review Code** to start a [three-second simulation](components/landing/review-demo.tsx). A red line scans the editor unless you prefer reduced motion. The demo highlights line 7, where a large discount can make the total negative. Select **Apply Fix** to see how `max(0, total - discount)` prevents that. **Replay Demo** restores the original code and starts another review. No code is sent to an AI service.
 
-Select **View Demo** in the hero to jump to the interactive preview. The Features and How It Works sections are planned. Sign In and Get Started are placeholders.
+Select **View Demo** in the hero to jump to the interactive preview. The [Features section](components/landing/features.tsx) presents six planned capabilities in a responsive bento grid. The [cards](components/ui/tilt-card.tsx) tilt on hover. The sample quality score and performance graph animate once when each graphic is at least halfway in view. These effects respect reduced-motion preferences.
+
+The grid also includes a Python bug example, a security illustration, a before-and-after code diff, and colored language badges from Simple Icons.
+
+How It Works is planned. Sign In and Get Started are placeholders.
 
 ## Run locally
 
