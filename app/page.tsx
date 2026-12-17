@@ -4,6 +4,7 @@ import CodePreview from "@/components/landing/code-preview";
 import Features from "@/components/landing/features";
 import Particles from "@/components/backgrounds/Particles";
 import HowItWorks from "@/components/landing/how-it-works";
+import CTA from "@/components/landing/cta";
 
 export default function Home() {
   return (
@@ -37,6 +38,7 @@ export default function Home() {
           <CodePreview />
           <Features />
           <HowItWorks />
+          <CTA />
         </div>
       </main>
     </>

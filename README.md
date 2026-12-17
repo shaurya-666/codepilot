@@ -18,7 +18,7 @@ The grid also includes a Python bug example, a security illustration, a before-a
 
 The **How It Works** section explains the planned review workflow in three steps. On wider screens, a red line connects the steps as they come into view. On smaller screens, the steps stack vertically. The timeline respects reduced-motion preferences.
 
-Sign In and Get Started are placeholders.
+The [Get Started banner](components/landing/cta.tsx) follows How It Works and uses the same button and arrow animation as the hero. Sign In and Get Started are placeholders.
 
 ## Run locally
 
