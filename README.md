@@ -4,7 +4,7 @@ CodePilot is an AI-powered code review assistant in development. The goal is to 
 
 ## Current progress
 
-The homepage features a centered hero with a faint grid and a red glow. The badge, headline, description, and buttons appear in sequence. Visitors who prefer reduced motion see the content immediately.
+The homepage pairs cursor-responsive [Light Rays](components/backgrounds/LightRays.tsx) with a faint grid and slow-moving [Particles](components/backgrounds/Particles.tsx) from React Bits. A denser particle layer spans the demo and Features sections. The hero badge, headline, description, and buttons appear in sequence. Visitors who prefer reduced motion see the content immediately.
 
 On small screens, the buttons stack vertically and the navigation opens in a right-side drawer. Switching to the desktop layout closes the drawer.
 

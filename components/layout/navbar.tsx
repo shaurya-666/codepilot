@@ -38,13 +38,13 @@ export default function Navbar() {
           </Link>
           <div className="hidden items-center gap-8 md:flex">
             {navLinks.map((link) => (
-              <Link
+              <a
                 key={link.href}
                 href={link.href}
                 className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
               >
                 {link.label}
-              </Link>
+              </a>
             ))}
           </div>
           <div className="hidden items-center gap-3 md:flex">
@@ -87,14 +87,14 @@ export default function Navbar() {
             </div>
             <nav className="mt-8 flex flex-col gap-2">
               {navLinks.map((link) => (
-                <Link
+                <a
                   key={link.href}
                   href={link.href}
                   className="rounded-lg px-3 py-3 text-base font-medium text-muted-foreground transition-colors hover:bg-card hover:text-foreground"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {link.label}
-                </Link>
+                </a>
               ))}
             </nav>
             <div className="mt-6 flex flex-col gap-3 border-t border-border pt-6">

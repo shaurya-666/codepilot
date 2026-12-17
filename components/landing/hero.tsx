@@ -1,9 +1,41 @@
 import { ArrowRight, Play, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import LightRays from "@/components/backgrounds/LightRays";
+import Particles from "@/components/backgrounds/Particles";
 
 export default function Hero() {
   return (
     <section className="relative isolate overflow-hidden mx-auto flex max-w-7xl flex-col items-center bg-radial-[ellipse_50%_45%_at_50%_40%] from-primary/20 to-transparent px-6 py-24 text-center md:py-32">
+      <div className="pointer-events-none absolute inset-0 -z-20">
+        <LightRays
+          raysOrigin="top-center"
+          raysColor="#ff3333"
+          raysSpeed={0.6}
+          lightSpread={0.8}
+          rayLength={2.5}
+          followMouse={true}
+          mouseInfluence={0.3}
+          glow={0.5}
+          opacity={0.75}
+        />
+      </div>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-10"
+      >
+        <Particles
+          particleCount={80}
+          particleColors={["#ffffff", "#ff3333"]}
+          particleBaseSize={90}
+          speed={0.05}
+          opacity={0.35}
+          glow={0.3}
+          twinkle={0.4}
+          moveParticlesOnHover={false}
+          clickBurst={false}
+          pixelRatio={1}
+        />
+      </div>
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10"
