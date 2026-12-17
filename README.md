@@ -16,7 +16,9 @@ Select **View Demo** in the hero to jump to the interactive preview. The [Featur
 
 The grid also includes a Python bug example, a security illustration, a before-and-after code diff, and colored language badges from Simple Icons.
 
-How It Works is planned. Sign In and Get Started are placeholders.
+The **How It Works** section explains the planned review workflow in three steps. On wider screens, a red line connects the steps as they come into view. On smaller screens, the steps stack vertically. The timeline respects reduced-motion preferences.
+
+Sign In and Get Started are placeholders.
 
 ## Run locally
 
@@ -37,6 +39,7 @@ CodePilot uses the Next.js App Router, React, TypeScript, and Tailwind CSS v4. T
 | --- | --- |
 | [app/page.tsx](app/page.tsx) | Homepage content |
 | [components/landing/hero.tsx](components/landing/hero.tsx) | Landing page headline and description |
+| [components/landing/how-it-works.tsx](components/landing/how-it-works.tsx) | Responsive three-step review timeline |
 | [app/layout.tsx](app/layout.tsx) | Site metadata, fonts, and dark mode |
 | [app/globals.css](app/globals.css) | Theme colors and global styles |
 | [components/layout/navbar.tsx](components/layout/navbar.tsx) | Desktop navigation and mobile drawer |
